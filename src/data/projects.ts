@@ -62,6 +62,17 @@ export const FEATURED_PROJECTS: Project[] = [
     liveLink: 'https://selcukozdemir23.github.io/atadey/',
   },
   {
+    name: same('KalkKıl'),
+    summary: {
+      tr: 'Namaz vakitlerini Diyanet yöntemiyle çevrimdışı hesaplayan mobil uygulama. Canlı geri sayım, bildirimler, ana ekran widgetı ve kıble pusulası var.',
+      en: 'Mobile app that calculates prayer times offline using the Diyanet method. Includes a live countdown, notifications, a home screen widget and a qibla compass.',
+    },
+    year: '2026',
+    stack: ['react native', 'typescript', 'adhan', 'kotlin'],
+    repoUrl: github('KalkKil'),
+    note: { tr: 'geliştirme sürüyor', en: 'in development' },
+  },
+  {
     name: same('Vize Canavarı'),
     summary: {
       tr: 'Hafta hafta ilerleyen vize hazırlık uygulaması; kurulabilir PWA olarak çalışıyor.',
@@ -151,16 +162,6 @@ export const WEB_PROJECTS: Project[] = [
     stack: ['react native', 'expo', 'typescript'],
     repoUrl: github('librewake'),
     note: { tr: 'geliştirme sürüyor', en: 'in development' },
-  },
-  {
-    name: same('KalkKıl'),
-    summary: {
-      tr: 'Namaz vakitlerini Diyanet yöntemiyle çevrimdışı hesaplayan mobil uygulama. Canlı geri sayım, bildirimler, ana ekran widgetı ve kıble pusulası var.',
-      en: 'Mobile app that calculates prayer times offline using the Diyanet method. Includes a live countdown, notifications, a home screen widget and a qibla compass.',
-    },
-    year: '2026',
-    stack: ['react native', 'typescript', 'adhan', 'kotlin'],
-    repoUrl: github('KalkKil'),
   },
   {
     name: { tr: 'Kelime Oyunu', en: 'Word Game' },
