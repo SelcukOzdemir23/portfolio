@@ -31,7 +31,7 @@ export type Dict = {
   }
   project: { live: string; repo: string }
   links: Record<
-    'cv' | 'email' | 'github' | 'linkedin' | 'medium' | 'gitlab' | 'linktree',
+    'cv' | 'email' | 'github' | 'linkedin' | 'medium' | 'gitlab' | 'linktree' | 'blog',
     string
   >
 }
@@ -81,6 +81,7 @@ export const DICT: Record<Lang, Dict> = {
       medium: 'medium',
       gitlab: 'gitlab',
       linktree: 'linktree',
+      blog: 'blog',
     },
   },
   en: {
@@ -127,6 +128,7 @@ export const DICT: Record<Lang, Dict> = {
       medium: 'medium',
       gitlab: 'gitlab',
       linktree: 'linktree',
+      blog: 'blog',
     },
   },
 }

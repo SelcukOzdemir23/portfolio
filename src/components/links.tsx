@@ -7,7 +7,7 @@ import {
   SiLinkedin,
   SiMedium,
 } from '@icons-pack/react-simple-icons'
-import { FileText } from 'lucide-react'
+import { FileText, Globe } from 'lucide-react'
 
 import type { Lang } from '@/i18n/config'
 import { DICT } from '@/i18n/dictionaries'
@@ -35,6 +35,7 @@ const PROFILES: {
     key: 'linkedin',
     href: 'https://www.linkedin.com/in/muserref-selcuk-ozdemir/',
   },
+  { icon: Globe, key: 'blog', href: 'https://biryervar-35ff23.gitlab.io/' },
   { icon: SiMedium, key: 'medium', href: 'https://medium.com/@muserrefselcuk' },
   { icon: SiGitlab, key: 'gitlab', href: 'https://gitlab.com/SelcukOzdemir23' },
   {
