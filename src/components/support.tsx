@@ -1,9 +1,14 @@
-import { SiBuymeacoffee } from '@icons-pack/react-simple-icons'
-
 import type { Lang } from '@/i18n/config'
 import { DICT } from '@/i18n/dictionaries'
-import { SUPPORT_URL } from '@/lib/site'
-import { buttonPrimary, surface } from '@/lib/styles'
+import { BASE_PATH, SUPPORT_URL } from '@/lib/site'
+import { surface } from '@/lib/styles'
+
+/*
+  Buy Me a Coffee'nin resmî düğmesi `public/` içinde durur; CDN'e bağımlı
+  kalmadan servis edilir. Markanın kendi görseli olduğu için iki dilde de
+  aynısı kullanılıyor, metni çevrilmiyor.
+*/
+const BUTTON_SRC = `${BASE_PATH}/buymeacoffee-button.png`
 
 /*
   Ana sayfanın sonunda duran açıklamalı destek çağrısı: ziyaretçi
@@ -22,13 +27,18 @@ export default function Support({ lang }: { lang: Lang }) {
       </p>
 
       <a
-        className={`${buttonPrimary} mt-5 inline-flex items-center gap-2`}
+        className="mt-5 inline-block"
         href={SUPPORT_URL}
         rel="noreferrer"
         target="_blank"
       >
-        <SiBuymeacoffee aria-hidden className="size-4" />
-        {dict.button}
+        <img
+          alt="Buy Me a Coffee"
+          className="h-[60px] w-auto"
+          height={153}
+          src={BUTTON_SRC}
+          width={545}
+        />
       </a>
     </section>
   )
