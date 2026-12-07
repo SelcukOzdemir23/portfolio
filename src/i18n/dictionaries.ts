@@ -34,6 +34,7 @@ export type Dict = {
     'cv' | 'email' | 'github' | 'linkedin' | 'medium' | 'gitlab' | 'linktree' | 'blog',
     string
   >
+  support: { label: string; text: string; button: string }
 }
 
 export const DICT: Record<Lang, Dict> = {
@@ -83,6 +84,11 @@ export const DICT: Record<Lang, Dict> = {
       linktree: 'linktree',
       blog: 'blog',
     },
+    support: {
+      label: 'destek',
+      text: 'Buradaki projeler işine yaradıysa bana bir kahve ısmarlayabilirsin.',
+      button: 'kahve ısmarla',
+    },
   },
   en: {
     present: 'Present',
@@ -129,6 +135,11 @@ export const DICT: Record<Lang, Dict> = {
       gitlab: 'gitlab',
       linktree: 'linktree',
       blog: 'blog',
+    },
+    support: {
+      label: 'support',
+      text: 'If the work here is useful to you, you can buy me a coffee.',
+      button: 'buy me a coffee',
     },
   },
 }

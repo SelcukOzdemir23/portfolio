@@ -4,6 +4,8 @@
 
 Yayında: https://selcukozdemir23.github.io/portfolio/
 
+[![Bir kahve ısmarla](https://img.shields.io/badge/Bir%20kahve%20%C4%B1smarla-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/selcukozdemir)
+
 ## Çalıştırma
 
 Bu proje `pnpm` kullanıyor.
@@ -41,6 +43,7 @@ kendi kök layout'u var, bu yüzden `<html lang>` değeri de doğru çıkıyor.
 - `src/data/education.ts`: eğitim
 - `src/data/skills.ts`: yetenek grupları
 - `src/components/links.tsx`: CV, e-posta ve sosyal bağlantılar
+- `src/components/support.tsx`: ana sayfanın sonundaki bağış bağlantısı
 - `public/MüşerrefSelçukÖzdemirCV.pdf`: siteye açılan CV
 
 CV'yi güncellediğinde aynı isimle `public/MüşerrefSelçukÖzdemirCV.pdf`
@@ -63,7 +66,7 @@ koyup `src/components/project.tsx` içindeki karta ekleyebilirsin.
 - Renk paleti, köşe yarıçapı ve gölge `src/app/globals.css` içindeki CSS
   değişkenlerinde tanımlı. Açık ve koyu tema ayrı ayrı yazılı, tema
   düğmesi sağ üstte.
-- Yazı tipleri `src/lib/fonts.ts` içinde yükleniyor (Space Grotesk +
+- Yazı tipleri `src/lib/fonts.ts` içinde yükleniyor (Outfit +
   JetBrains Mono).
 - Kart, çip ve düğme sınıfları `src/lib/styles.ts` içinde tek yerden
   yönetiliyor.

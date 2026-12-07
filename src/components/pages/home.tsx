@@ -1,6 +1,7 @@
 import Links from '@/components/links'
 import { ProjectCard } from '@/components/project'
 import Section from '@/components/section'
+import Support from '@/components/support'
 import { FEATURED_PROJECTS } from '@/data/projects'
 import { DICT } from '@/i18n/dictionaries'
 import { pageHref, type Lang } from '@/i18n/config'
@@ -51,6 +52,8 @@ export default function Home({ lang }: { lang: Lang }) {
           })}
         </div>
       </Section>
+
+      <Support lang={lang} />
     </div>
   )
 }
