@@ -5,9 +5,11 @@ import { Link } from 'next-view-transitions'
 import { usePathname } from 'next/navigation'
 
 import { ThemeSwitcher } from './theme-switcher'
+import { SiBuymeacoffee } from '@icons-pack/react-simple-icons'
+
 import { langPath, pageHref, type Lang } from '@/i18n/config'
 import { DICT } from '@/i18n/dictionaries'
-import { BASE_PATH } from '@/lib/site'
+import { BASE_PATH, SUPPORT_URL } from '@/lib/site'
 
 /*
   basePath (GitHub Pages) ve dil önekini ayıklayıp aktif sekmeyi
@@ -70,6 +72,20 @@ export default function Nav({ lang }: { lang: Lang }) {
           {other}
         </Link>
         <ThemeSwitcher label={dict.nav.theme} />
+
+        {/*
+          Destek kısayolu: gezinme bağlantısı değil, tek dış çağrı. Bu
+          yüzden markanın sarısıyla, nav'ın diğer öğelerinden ayrılıyor.
+        */}
+        <a
+          aria-label={dict.nav.support}
+          className="rounded-base hover:bg-main-foreground/15 px-3 py-1.5 text-[#ffdd00] transition-colors"
+          href={SUPPORT_URL}
+          rel="noreferrer"
+          target="_blank"
+        >
+          <SiBuymeacoffee aria-hidden className="size-4" />
+        </a>
       </nav>
     </div>
   )

@@ -2,14 +2,13 @@ import { SiBuymeacoffee } from '@icons-pack/react-simple-icons'
 
 import type { Lang } from '@/i18n/config'
 import { DICT } from '@/i18n/dictionaries'
+import { SUPPORT_URL } from '@/lib/site'
 import { buttonPrimary, surface } from '@/lib/styles'
 
-/* Bağış sayfası; adres değişirse yalnızca burası güncellenir. */
-const SUPPORT_URL = 'https://buymeacoffee.com/selcukozdemir'
-
 /*
-  Ana sayfanın sonunda duran tek destek çağrısı: ziyaretçi projeleri
-  gördükten sonra karşılaşır, her sayfada tekrarlanmaz.
+  Ana sayfanın sonunda duran açıklamalı destek çağrısı: ziyaretçi
+  projeleri gördükten sonra karşılaşır. Nav'daki ikon kısayolu her
+  sayfada duruyor, bu blok yalnızca ana sayfada.
 */
 export default function Support({ lang }: { lang: Lang }) {
   const dict = DICT[lang].support

@@ -1,10 +1,14 @@
+<p align="center">
+  <a href="https://buymeacoffee.com/selcukozdemir" target="_blank">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Bir kahve ısmarla" height="60">
+  </a>
+</p>
+
 > Kişisel portfolyo sitesi. Next.js 15, Tailwind CSS 4 ve neobrutalist
 > iskelet üzerine kurulu; mavi aksan, sert gölge ve mono etiketlerle
 > kendi içeriğime uyarlanmış, iki dilli bir sürüm.
 
 Yayında: https://selcukozdemir23.github.io/portfolio/
-
-[![Bir kahve ısmarla](https://cdn.buymeacoffee.com/buttons/v2/default-blue.png)](https://buymeacoffee.com/selcukozdemir)
 
 ## Çalıştırma
 

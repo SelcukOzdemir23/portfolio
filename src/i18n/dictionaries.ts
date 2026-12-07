@@ -12,6 +12,7 @@ export type Dict = {
     work: string
     theme: string
     language: string
+    support: string
   }
   home: { role: string; intro: string; featured: string; all: string }
   about: {
@@ -46,6 +47,7 @@ export const DICT: Record<Lang, Dict> = {
       work: 'projeler',
       theme: 'Temayı değiştir',
       language: 'Dili değiştir',
+      support: 'Kahve ısmarla',
     },
     home: {
       role: 'yapay zekâ geliştiricisi ve veri bilimci adayı',
@@ -98,6 +100,7 @@ export const DICT: Record<Lang, Dict> = {
       work: 'projects',
       theme: 'Toggle theme',
       language: 'Switch language',
+      support: 'Buy me a coffee',
     },
     home: {
       role: 'AI developer and data scientist candidate',
