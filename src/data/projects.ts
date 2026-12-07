@@ -29,6 +29,17 @@ const github = (repo: string) => `https://github.com/SelcukOzdemir23/${repo}`
 /* Önem sırası: ana sayfada ilk dördü, projeler sayfasında tamamı kart olarak. */
 export const FEATURED_PROJECTS: Project[] = [
   {
+    name: same('LibreWake'),
+    summary: {
+      tr: 'Reklamsız, hesapsız ve internetsiz çalışan açık kaynak Android çalar saat. Alarmı susturmak için matematik çözmek, adım atmak ya da ışığı açmak gerekiyor; görev bitmeden alarm susmuyor.',
+      en: 'Open-source Android alarm that runs with no ads, no account and no internet. Silencing it means solving maths, walking steps or turning the lights on; the alarm does not stop before the mission is done.',
+    },
+    year: '2026',
+    stack: ['react native', 'expo', 'kotlin', 'typescript'],
+    repoUrl: github('librewake'),
+    liveLink: 'https://selcukozdemir23.github.io/librewake/',
+  },
+  {
     name: same('Shelf'),
     summary: {
       tr: 'Açık kaynaklı uygulamaların derlemelerini GitHub üzerinden yayınladığı bağımsız, statik bir kataloğudur. Çalışma zamanı API’si ve hesap gerektirmez.',
@@ -152,17 +163,6 @@ export const FEATURED_PROJECTS: Project[] = [
 
 /* Diğerleri, iki grup halinde listelenir. */
 export const WEB_PROJECTS: Project[] = [
-  {
-    name: same('LibreWake'),
-    summary: {
-      tr: 'Reklamsız, takipsiz ve tamamen çevrimdışı çalışan çalar saat. Alarmı susturmak için fotoğraf çekmek, adım atmak ya da matematik sorusu çözmek gerekiyor.',
-      en: 'Alarm clock with no ads, no tracking and full offline operation. To silence the alarm you have to take a photo, walk a number of steps or solve a maths problem.',
-    },
-    year: '2026',
-    stack: ['react native', 'expo', 'typescript'],
-    repoUrl: github('librewake'),
-    note: { tr: 'geliştirme sürüyor', en: 'in development' },
-  },
   {
     name: { tr: 'Kelime Oyunu', en: 'Word Game' },
     summary: {
