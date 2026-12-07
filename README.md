@@ -4,7 +4,7 @@
 
 Yayında: https://selcukozdemir23.github.io/portfolio/
 
-[![Bir kahve ısmarla](https://img.shields.io/badge/Bir%20kahve%20%C4%B1smarla-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/selcukozdemir)
+[![Bir kahve ısmarla](https://cdn.buymeacoffee.com/buttons/v2/default-blue.png)](https://buymeacoffee.com/selcukozdemir)
 
 ## Çalıştırma
 
