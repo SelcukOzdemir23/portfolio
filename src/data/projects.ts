@@ -81,6 +81,7 @@ export const FEATURED_PROJECTS: Project[] = [
     year: '2026',
     stack: ['react native', 'typescript', 'adhan', 'kotlin'],
     repoUrl: github('KalkKil'),
+    liveLink: 'https://selcukozdemir23.github.io/KalkKil/',
     note: { tr: 'geliştirme sürüyor', en: 'in development' },
   },
   {
