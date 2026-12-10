@@ -24,9 +24,12 @@ export type Project = {
 
 const same = (name: string): LocalizedText => ({ tr: name, en: name })
 
+/* Ana sayfada gösterilen öne çıkan proje sayısı. */
+export const HOME_PROJECT_COUNT = 5
+
 const github = (repo: string) => `https://github.com/SelcukOzdemir23/${repo}`
 
-/* Önem sırası: ana sayfada ilk dördü, projeler sayfasında tamamı kart olarak. */
+/* Önem sırası: ana sayfada ilk beşi, projeler sayfasında tamamı kart olarak. */
 export const FEATURED_PROJECTS: Project[] = [
   {
     name: same('LibreWake'),

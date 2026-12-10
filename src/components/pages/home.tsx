@@ -2,7 +2,7 @@ import Links from '@/components/links'
 import { ProjectCard } from '@/components/project'
 import Section from '@/components/section'
 import Support from '@/components/support'
-import { FEATURED_PROJECTS } from '@/data/projects'
+import { FEATURED_PROJECTS, HOME_PROJECT_COUNT } from '@/data/projects'
 import { DICT } from '@/i18n/dictionaries'
 import { pageHref, type Lang } from '@/i18n/config'
 import { inlineLink } from '@/lib/styles'
@@ -41,7 +41,7 @@ export default function Home({ lang }: { lang: Lang }) {
         title={dict.home.featured}
       >
         <div className="grid gap-5 sm:grid-cols-2">
-          {FEATURED_PROJECTS.slice(0, 4).map((project) => {
+          {FEATURED_PROJECTS.slice(0, HOME_PROJECT_COUNT).map((project) => {
             return (
               <ProjectCard
                 key={project.name.en}
